@@ -75,6 +75,7 @@ Static mirroring can't fully rebuild **client-rendered SPAs** — a Nuxt/Next/Vu
 - The web UI is styled with the linkable **design_space** system (loads from `~/design-space-studio/`, else the bundled `./design-system/`).
 - Point it only at sites you have the right to copy; it fetches whatever URL you give it.
 - Python 3.8+ · `requests` · `beautifulsoup4` · `lxml` · `flask`
+- **Contributing / picking this up?** Read [`CLAUDE.md`](CLAUDE.md) — the architecture map, invariants, and handoff notes for developers and agents.
 
 ---
 
